@@ -1,0 +1,1231 @@
+{
+  "info": {
+    "_postman_id": "1884a11c-4cf9-4f23-a8e0-01416c9b2a80",
+    "name": "Namaste Bharat News",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "47091384"
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "register(Admin)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"firstname\": \"Kamelsh\",\n    \"lastname\": \"Dave\",\n    \"username\": \"kamleshdave\",\n    \"email\": \"dkamlesh1970@gmail.com\",\n    \"password\": \"NamasteBharat@2025#\",\n    \"roles\": [\n        \"admin\"\n    ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseurl}}/auth/register",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "login (admin)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{admin_email}}\",\n  \"password\": \"{{admin_password}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseurl}}/auth/login",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "login(user)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{user_email}}\",\n  \"password\": \"{{user_password}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseurl}}/auth/login",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "profile",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/auth/me",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "auth",
+                "me"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "debug-token",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/auth/debug-token",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "auth",
+                "debug-token"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "change-password",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"oldPassword\" : \"admin123\", \n    \"newPassword\": \"Admin@123\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseurl}}/auth/change-password",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "auth",
+                "change-password"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Register (user)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"firstname\": \"Test\",\n    \"lastname\": \"User\",\n    \"username\": \"test_user\",\n    \"email\": \"testuser@gmail.com\",\n    \"password\": \"test123\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseurl}}/auth/register",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Admin",
+      "item": [
+        {
+          "name": "Managers",
+          "item": [
+            {
+              "name": "manager's permissions",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"permissions\": [\"manage_articles\", \"manage_categories\"]\n}\n",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseurl}}/managers/6989dc07656336f6eb8d0700/permissions",
+                  "host": [
+                    "{{baseurl}}"
+                  ],
+                  "path": [
+                    "managers",
+                    "6989dc07656336f6eb8d0700",
+                    "permissions"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "single manager",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseurl}}/managers/6989dc07656336f6eb8d0700",
+                  "host": [
+                    "{{baseurl}}"
+                  ],
+                  "path": [
+                    "managers",
+                    "6989dc07656336f6eb8d0700"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "create Manager",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"userId\": \"6989da0458c8dd8297503972\",\n  \"permissions\": [\"manage_articles\", \"manage_videos\"],\n  \"widgets\": [\"analytics\", \"recent_articles\"]\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseurl}}/managers",
+                  "host": [
+                    "{{baseurl}}"
+                  ],
+                  "path": [
+                    "managers"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "get all mangers",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseurl}}/managers",
+                  "host": [
+                    "{{baseurl}}"
+                  ],
+                  "path": [
+                    "managers"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Manager's Dashborad Widgests",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"widgets\": [\"analytics\", \"recent_videos\"]\n}"
+                },
+                "url": {
+                  "raw": "{{baseurl}}/managers/6989dc07656336f6eb8d0700/widgets",
+                  "host": [
+                    "{{baseurl}}"
+                  ],
+                  "path": [
+                    "managers",
+                    "6989dc07656336f6eb8d0700",
+                    "widgets"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update manager status",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"status\": \"active\"\n}"
+                },
+                "url": {
+                  "raw": "{{baseurl}}/managers/6989dc07656336f6eb8d0700/status",
+                  "host": [
+                    "{{baseurl}}"
+                  ],
+                  "path": [
+                    "managers",
+                    "6989dc07656336f6eb8d0700",
+                    "status"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Manager Activity",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseurl}}/managers/activity/report",
+                  "host": [
+                    "{{baseurl}}"
+                  ],
+                  "path": [
+                    "managers",
+                    "activity",
+                    "report"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "specific manager",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseurl}}/managers/activity/report/6989dc07656336f6eb8d0700",
+                  "host": [
+                    "{{baseurl}}"
+                  ],
+                  "path": [
+                    "managers",
+                    "activity",
+                    "report",
+                    "6989dc07656336f6eb8d0700"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "create admin",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"userId\": \"6989bf65db0f7b914698ff73\", \n    \"settings\":{}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseurl}}/admin",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "admin"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get all users",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/users",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get all admin",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/admin",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "admin"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get configs",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/admin/me/config",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "admin",
+                "me",
+                "config"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update settings",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"settings\": {\n        \"key\": \"value\"\n    }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseurl}}/admin/6989c8d9db0f7b914698ffa7/settings",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "admin",
+                "6989c8d9db0f7b914698ffa7",
+                "settings"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update admin status",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n   \"status\": \"active\"\n\n}"
+            },
+            "url": {
+              "raw": "{{baseurl}}/admin/6989c8d9db0f7b914698ffa7/status",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "admin",
+                "6989c8d9db0f7b914698ffa7",
+                "status"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "User",
+      "item": [
+        {
+          "name": "user profile",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/users/me",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "users",
+                "me"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "logout",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/users/logout",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "users",
+                "logout"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Managers",
+      "item": [
+        {
+          "name": "get config",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/managers/me/config",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "managers",
+                "me",
+                "config"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Articles",
+      "item": [
+        {
+          "name": "get all articles",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/articles",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "articles"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "New Request",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "get articles with search",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/articles/search?q=Gujarat",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "articles",
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "Gujarat"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get articles with slug (keyword)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/articles/best-places-to-visit-in-gujarat",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "articles",
+                "best-places-to-visit-in-gujarat"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "create articles",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Exploring Space\",\n  \"excerpt\": \"A deep dive into the cosmos.\",\n  \"content\": [{\"type\": \"paragraph\", \"children\": [{\"text\": \"Space is vast...\"}]}],\n  \"category\": \"Astronomy\", \n  \"featuredImage\": \"https://example.com/space.jpg\",\n  \"status\": \"published\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseurl}}/articles",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "articles"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Categories",
+      "item": [
+        {
+          "name": "categories",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/categories",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "categories"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "single category",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/categories/6989e42f9a531e4e3cbfe2db",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "categories",
+                "6989e42f9a531e4e3cbfe2db"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "create categories",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Politics\",\n  \"slug\": \"politics\",\n  \"color\": \"#FF0000\",\n  \"banner\": \"url\",\n  \"parentId\": \"parent_id\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseurl}}/categories",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "categories"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update categories",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/categories/6989e28ba77548e4c6212617",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "categories",
+                "6989e28ba77548e4c6212617"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete categories",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/categories/6989e28ba77548e4c6212617",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "categories",
+                "6989e28ba77548e4c6212617"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "videos",
+      "item": [
+        {
+          "name": "get all videos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/videos",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "videos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get video with slug (keyword)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/videos/Gujarat-Update",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "videos",
+                "Gujarat-Update"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "upload video (YT)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Video Title\",\n  \"videoUrl\": \"https://www.youtube.com/watch?v=Iz9gAEz5HZE\",\n  \"thumbnail\": \"url\",\n  \"description\": \"...\",\n  \"category\": \"bussiness\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseurl}}/videos",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "videos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update videos",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/videos/:id",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "videos",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete video",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/videos/:id",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "videos",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Shorts",
+      "item": [
+        {
+          "name": "get all shorts",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/shorts",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "shorts"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "upload shorts",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Short Title\",\n  \"content\": \"Short text content...\",\n  \"videoUrl\": \"https://www.youtube.com/shorts/Hmkkc5RzIH0\",\n  \"thumbnail\": \"https://www.youtube.com/shorts/Hmkkc5RzIH0\",\n  \"category\": \"argo\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseurl}}/shorts",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "shorts"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update shorts",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/shorts/:id",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "shorts",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get short with slug (keyword)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/shorts/Gujarat_update",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "shorts",
+                "Gujarat_update"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete shorts",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/shorts/:id",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "shorts",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "web stories",
+      "item": [
+        {
+          "name": "get web stories",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseurl}}/web-stories",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "web-stories"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get web-story with slug (keyword)",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "{{baseurl}}/web-stories/Gujarat_update",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "web-stories",
+                "Gujarat_update"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "create web-story",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/web-stories",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "web-stories"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get single web-story",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "{{baseurl}}/web-stories/:id",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "web-stories",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete web-stories",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/web-stories",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "web-stories"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "E Papers",
+      "item": [
+        {
+          "name": "upload e-paper",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/epapers",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "epapers"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get e-papers",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseurl}}/epapers",
+              "host": [
+                "{{baseurl}}"
+              ],
+              "path": [
+                "epapers"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{access_token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          "// Parse the response JSON",
+          "const response = pm.response.json();",
+          "console.log(\"Response\", response)",
+          "",
+          "// Check if response contains the expected structure",
+          "if (response.statusCode === 201) {",
+          "    const accessToken = response.body.access_token;",
+          "",
+          "    // Save tokens into environment variables",
+          "    if (accessToken) {",
+          "        pm.collectionVariables.set(\"access_token\", accessToken);",
+          "        console.log(\"Access token saved:\", accessToken);",
+          "    } else {",
+          "        console.error(\"Access token not found in the response.\");",
+          "    }",
+          "",
+          "} else {",
+          "    console.error(\"Response does not contain expected data structure.\");",
+          "}",
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "user_email",
+      "value": ""
+    },
+    {
+      "key": "user_password",
+      "value": ""
+    },
+    {
+      "key": "access_token",
+      "value": ""
+    },
+    {
+      "key": "admin_email",
+      "value": ""
+    },
+    {
+      "key": "admin_password",
+      "value": ""
+    }
+  ]
+}
